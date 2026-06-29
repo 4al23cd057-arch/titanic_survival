@@ -1,0 +1,16 @@
+Age,Experience,Education,City,Salary
+25,2,Bachelor,New York,55000
+30,5,Master,Los Angeles,80000
+45,15,PhD,San Francisco,150000
+,1,High School,Chicago,40000
+35,8,Bachelor,Houston,85000
+28,4,Master,New York,72000
+50,20,PhD,San Francisco,180000
+32,7,,Los Angeles,90000
+22,0,High School,Chicago,35000
+38,10,Bachelor,Houston,95000
+,12,Master,New York,110000
+40,14,PhD,Los Angeles,135000
+29,5,Bachelor,San Francisco,95000
+42,16,Master,Chicago,115000
+31,6,Bachelor,Houston,78000
